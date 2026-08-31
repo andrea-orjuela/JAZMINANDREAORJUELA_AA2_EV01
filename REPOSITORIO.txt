@@ -1,0 +1,8 @@
+EVIDENCIA GA7-220501096-AA2-EV01
+Proyecto: Mordiscos
+
+REPOSITORIO GITHUB:
+https://github.com/TU-USUARIO/Mordiscos
+
+IMPORTANTE:
+Antes de entregar, reemplazar TU-USUARIO por el usuario real de GitHub después de crear el repositorio y subir el proyecto.
